@@ -1,76 +1,101 @@
-# Divyashree N | Personal Portfolio
+# Divyashree N — Portfolio
 
-Welcome to my personal portfolio repository!
+A responsive, static HTML/CSS/JavaScript portfolio based on the supplied December 2026 resume and the previous portfolio. No npm, framework, backend, paid hosting, or API key is required.
 
-I am an MCA graduate and aspiring Software Developer with an interest in software development, application development, web technologies, and software quality.
+## Folder structure
 
-This portfolio showcases my technical skills, internship experience, academic projects, and professional journey.
+```
+index.html
+styles.css
+script.js
+README.md
+.nojekyll
+assets/
+  Divyashree_Resume.pdf
+  profile.jpg                     (optional — add your own photo)
+  projects/                       (optional — add real project screenshots)
+    snap-deals.jpg
+    career-guidance.jpg
+    esg-reporting.jpg
+  certificates/                   (add your actual certificate images)
+    python-essentials-1.jpg
+    python-essentials-2.jpg
+    research-methodology-ipr.jpg
+    cloud-computing.jpg
+```
 
-## About Me
+Only the resume is supplied in the package. Photo, screenshots and certificates have not been provided. The site displays a monogram, project covers, and simple issuer labels as fallbacks; these are not fabricated certificates or screenshots. Preview controls activate automatically when each actual image is available.
 
-- MCA Graduate
-- Aspiring Software Developer
-- Interested in Application Development and Web Technologies
-- Familiar with software testing, debugging, and troubleshooting
-- Enthusiastic about continuous learning and solving technical problems
+## 1. Preview locally
 
-## Technical Skills
+1. Extract the ZIP file.
+2. Open the extracted folder in VS Code.
+3. Open `index.html` in your browser, or use the Live Server extension if installed in VS Code.
+4. Test the navigation, theme toggle, project filters, resume download and certificate previews.
 
-- **Programming Languages:** Java, Python, JavaScript, PHP
-- **Web Technologies:** HTML5, CSS3, Bootstrap
-- **Application Development:** Android Development, XML
-- **Database Technologies:** MySQL, Firebase Realtime Database
-- **Development Tools:** Git, GitHub, VS Code, Android Studio
-- **Operating Systems & Scripting:** Linux, Bash
-- **Core Competencies:** Software Testing, Debugging, Problem-Solving, Application Security Fundamentals
+## 2. Add certificates
 
-## Internship Experience
+1. Collect your real certificate images. Save them as JPG files, ideally with readable text and reasonable file sizes.
+2. Put each file in `assets/certificates/` with exactly these names:
 
-**Cyber Security & Ethical Hacking Intern**
-- Contributed to the ESG Reporting Engine through application testing, debugging, and technical documentation.
-- Reviewed application workflows for potential security vulnerabilities and reliability issues.
-- Worked with Linux, Bash, Git, and GitHub during technical assignments.
+| Certificate | Filename |
+| --- | --- |
+| Python Essentials 1 | python-essentials-1.jpg |
+| Python Essentials 2 | python-essentials-2.jpg |
+| Research Methodology & IPR | research-methodology-ipr.jpg |
+| Cloud Computing | cloud-computing.jpg |
 
-**Frontend Developer Intern**
-- Developed responsive web interfaces using HTML, CSS, and JavaScript.
-- Supported UI implementation, testing, and debugging.
-- Applied responsive design and usability principles.
+If your images are PNG, use their real extension and edit the corresponding `data-src` attribute in index.html. Renaming a PNG extension to JPG does not actually convert the image. Filenames are case-sensitive on GitHub Pages.
 
-## Featured Projects
+When the image loads, its preview appears automatically. Clicking it opens a large view and an option to open the original image. Escape or the close button exits the preview.
 
-**ESG Reporting Engine**
-- Application testing, debugging, documentation, and security-focused workflow reviews.
+To add another certificate, copy an existing `<article class="cert-card"> ... </article>` inside the certifications section in index.html. Update the title, issuer, alt text, aria-label, and data-src filename, then put the new actual image in the certificates folder. No JavaScript change is required.
 
-**Snap Deals – Android Application**
-- Marketplace application developed using Java, XML, Android Studio, and Firebase.
+## 3. Add optional profile and project images
 
-**Student Career Guidance System**
-- Web-based application designed to support students in exploring career opportunities.
+- Save a professional headshot at `assets/profile.jpg` (a square or portrait photo is recommended).
+- Save genuine screenshots as `assets/projects/snap-deals.jpg`, `assets/projects/career-guidance.jpg`, and `assets/projects/esg-reporting.jpg`.
+- For a different filename or image extension, edit the appropriate data-src in index.html.
+- If you do not want to share a photo or screenshots, leave the files absent and the designed fallbacks will stay visible.
 
-## Portfolio Features
+## 4. Update your existing GitHub Pages portfolio
 
-- Professional introduction
-- Technical skills
-- Internship experience
-- Academic projects
-- Education
-- Contact information
-- Resume download
+Your existing repository: https://github.com/nbhoomi567-hash/Divyashree_N_PortFolio.github.io
 
-## Technologies Used
+Your previous published URL: https://nbhoomi567-hash.github.io/Divyashree_N_PortFolio.github.io/
 
-HTML5 | CSS3 | JavaScript
+These are taken from your earlier portfolio information, not live-verified here.
 
-## Connect With Me
+1. Sign in to your GitHub account and open the existing portfolio repository.
+2. Before editing, keep a local backup of the old files.
+3. Extract the downloaded ZIP. Upload its contents (not the ZIP and not an extra containing folder) to the repository's configured publishing folder. In the usual root setup, index.html, styles.css, script.js, .nojekyll and assets/ must sit at the repository root.
+4. On GitHub, use Add file → Upload files to upload the extracted files and folders, or use Git locally. Confirm the files are in the right locations before committing.
+5. Keep unrelated existing assets unless you intentionally want to delete them.
+6. Open Settings → Pages. If the site is already working, leave the existing source configuration unchanged. If setting up from scratch, use Deploy from a branch, select your publishing branch (usually main), and choose /(root) if the files were placed at the root.
+7. Commit the changes and wait for GitHub Pages to finish deploying. Reopen the published link or hard refresh if an older cached version appears.
+8. Test the public portfolio on a phone and desktop. Check that the PDF downloads, LinkedIn/GitHub links open correctly, and each uploaded certificate is viewable.
 
-- **LinkedIn:** https://www.linkedin.com/in/divyashree-n-14b35138b/
-- **GitHub:** https://github.com/nbhoomi567-hash
-- **Email:** nbhoomi567@gmail.com
+### Optional Git workflow (from a clone of your existing repository)
 
----
+Copy the package's files and folders into the cloned repository. Then, on the branch used for publishing:
 
-Thank you for visiting my portfolio!
+```bash
+git status
+git add index.html styles.css script.js README.md .nojekyll assets/
+git commit -m "Redesign portfolio and add certificate gallery"
+git push
+```
 
-I am always interested in learning, growing, and exploring new opportunities in the technology industry.
+If the repository uses a README you want to preserve, do not overwrite that README; keep this guide locally instead. Do not force-push.
 
-**Divyashree N**
+## 5. Keep the portfolio current
+
+- Replace assets/Divyashree_Resume.pdf with your updated resume whenever needed.
+- Update descriptions, internships, achievements, skills, and education in index.html.
+- Edit styles.css to customize color variables, spacing and layout.
+- Edit script.js only if changing interactions.
+- All authentic certificate images should be legible and genuinely yours. Review them for private information (certificate IDs, signatures, addresses, QR codes) before making them public; redact sensitive details if appropriate.
+- The current resume and phone number are included, as in your original portfolio. Remove anything you prefer not to publish, including from the PDF itself.
+- The portfolio uses the updated LinkedIn address from the supplied resume. Confirm social URLs before publishing. Individual project repository URLs were not present in the supplied source, so the site links to your GitHub profile without inventing repository links.
+
+Made with HTML5, CSS3 and vanilla JavaScript.
