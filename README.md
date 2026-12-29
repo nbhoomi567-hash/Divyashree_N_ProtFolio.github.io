@@ -1,101 +1,189 @@
-# Divyashree N — Portfolio
+Divyashree N | Personal Portfolio
 
-A responsive, static HTML/CSS/JavaScript portfolio based on the supplied December 2026 resume and the previous portfolio. No npm, framework, backend, paid hosting, or API key is required.
+Software Development | Application Development | Web Technologies | Cybersecurity
 
-## Folder structure
+Welcome to my personal portfolio! This website represents my academic background, technical skills, internship experience, projects, certifications and professional interests.
 
-```
-index.html
-styles.css
-script.js
-README.md
-.nojekyll
-assets/
-  Divyashree_Resume.pdf
-  profile.jpg                     (optional — add your own photo)
-  projects/                       (optional — add real project screenshots)
-    snap-deals.jpg
-    career-guidance.jpg
-    esg-reporting.jpg
-  certificates/                   (add your actual certificate images)
-    python-essentials-1.jpg
-    python-essentials-2.jpg
-    research-methodology-ipr.jpg
-    cloud-computing.jpg
-```
+🌐 Portfolio Website
 
-Only the resume is supplied in the package. Photo, screenshots and certificates have not been provided. The site displays a monogram, project covers, and simple issuer labels as fallbacks; these are not fabricated certificates or screenshots. Preview controls activate automatically when each actual image is available.
+Explore My Portfolio
 
-## 1. Preview locally
+👩‍💻 About Me
 
-1. Extract the ZIP file.
-2. Open the extracted folder in VS Code.
-3. Open `index.html` in your browser, or use the Live Server extension if installed in VS Code.
-4. Test the navigation, theme toggle, project filters, resume download and certificate previews.
+I am an MCA graduate with a foundation in software development, application development, web technologies and computer science fundamentals.
 
-## 2. Add certificates
+Through my academic projects and internships, I have gained practical experience in programming, responsive web development, Android application development, database management, software testing, debugging and application security.
 
-1. Collect your real certificate images. Save them as JPG files, ideally with readable text and reasonable file sizes.
-2. Put each file in `assets/certificates/` with exactly these names:
+I enjoy exploring new technologies, solving problems and developing practical digital solutions. I believe in continuous learning, teamwork and adapting to new challenges.
 
-| Certificate | Filename |
-| --- | --- |
-| Python Essentials 1 | python-essentials-1.jpg |
-| Python Essentials 2 | python-essentials-2.jpg |
-| Research Methodology & IPR | research-methodology-ipr.jpg |
-| Cloud Computing | cloud-computing.jpg |
+✨ Portfolio Features
 
-If your images are PNG, use their real extension and edit the corresponding `data-src` attribute in index.html. Renaming a PNG extension to JPG does not actually convert the image. Filenames are case-sensitive on GitHub Pages.
+Modern and professional UI/UX design
 
-When the image loads, its preview appears automatically. Clicking it opens a large view and an option to open the original image. Escape or the close button exits the preview.
+Responsive layouts for desktop, tablet and mobile devices
 
-To add another certificate, copy an existing `<article class="cert-card"> ... </article>` inside the certifications section in index.html. Update the title, issuer, alt text, aria-label, and data-src filename, then put the new actual image in the certificates folder. No JavaScript change is required.
+Interactive light and dark modes
 
-## 3. Add optional profile and project images
+Technical skills showcase
 
-- Save a professional headshot at `assets/profile.jpg` (a square or portrait photo is recommended).
-- Save genuine screenshots as `assets/projects/snap-deals.jpg`, `assets/projects/career-guidance.jpg`, and `assets/projects/esg-reporting.jpg`.
-- For a different filename or image extension, edit the appropriate data-src in index.html.
-- If you do not want to share a photo or screenshots, leave the files absent and the designed fallbacks will stay visible.
+Internship and professional experience
 
-## 4. Update your existing GitHub Pages portfolio
+Interactive project gallery
 
-Your existing repository: https://github.com/nbhoomi567-hash/Divyashree_N_PortFolio.github.io
+Certification gallery with image preview support
 
-Your previous published URL: https://nbhoomi567-hash.github.io/Divyashree_N_PortFolio.github.io/
+Academic qualifications
 
-These are taken from your earlier portfolio information, not live-verified here.
+Downloadable professional resume
 
-1. Sign in to your GitHub account and open the existing portfolio repository.
-2. Before editing, keep a local backup of the old files.
-3. Extract the downloaded ZIP. Upload its contents (not the ZIP and not an extra containing folder) to the repository's configured publishing folder. In the usual root setup, index.html, styles.css, script.js, .nojekyll and assets/ must sit at the repository root.
-4. On GitHub, use Add file → Upload files to upload the extracted files and folders, or use Git locally. Confirm the files are in the right locations before committing.
-5. Keep unrelated existing assets unless you intentionally want to delete them.
-6. Open Settings → Pages. If the site is already working, leave the existing source configuration unchanged. If setting up from scratch, use Deploy from a branch, select your publishing branch (usually main), and choose /(root) if the files were placed at the root.
-7. Commit the changes and wait for GitHub Pages to finish deploying. Reopen the published link or hard refresh if an older cached version appears.
-8. Test the public portfolio on a phone and desktop. Check that the PDF downloads, LinkedIn/GitHub links open correctly, and each uploaded certificate is viewable.
+GitHub, LinkedIn and contact integration
 
-### Optional Git workflow (from a clone of your existing repository)
+🛠️ Technical Skills
 
-Copy the package's files and folders into the cloned repository. Then, on the branch used for publishing:
+Category
 
-```bash
-git status
-git add index.html styles.css script.js README.md .nojekyll assets/
-git commit -m "Redesign portfolio and add certificate gallery"
-git push
-```
+Technologies
 
-If the repository uses a README you want to preserve, do not overwrite that README; keep this guide locally instead. Do not force-push.
+Programming Languages
 
-## 5. Keep the portfolio current
+Java, Python, JavaScript, PHP
 
-- Replace assets/Divyashree_Resume.pdf with your updated resume whenever needed.
-- Update descriptions, internships, achievements, skills, and education in index.html.
-- Edit styles.css to customize color variables, spacing and layout.
-- Edit script.js only if changing interactions.
-- All authentic certificate images should be legible and genuinely yours. Review them for private information (certificate IDs, signatures, addresses, QR codes) before making them public; redact sensitive details if appropriate.
-- The current resume and phone number are included, as in your original portfolio. Remove anything you prefer not to publish, including from the PDF itself.
-- The portfolio uses the updated LinkedIn address from the supplied resume. Confirm social URLs before publishing. Individual project repository URLs were not present in the supplied source, so the site links to your GitHub profile without inventing repository links.
+Web Development
 
-Made with HTML5, CSS3 and vanilla JavaScript.
+HTML5, CSS3, Bootstrap, Responsive Web Design
+
+Application Development
+
+Android Studio, Java, XML, Firebase
+
+Databases
+
+SQL, MySQL, SQL Server, Firebase Realtime Database
+
+Development Tools
+
+Git, GitHub, VS Code
+
+Cybersecurity
+
+Linux, Bash, Security Testing, Vulnerability Assessment Fundamentals
+
+Software Engineering
+
+OOP, Testing, Debugging, Problem-Solving
+
+💼 Internship Experience
+
+Cyber Security & Ethical Hacking Intern
+
+CampusPe – Edufu Technologies Pvt. Ltd.
+
+February 2026 – May 2026 | Bengaluru
+
+Contributed to application testing, debugging and security reviews.
+
+Supported the ESG Reporting Engine project.
+
+Worked with Linux, Bash, Git and GitHub.
+
+Prepared technical documentation and reviewed application workflows.
+
+Frontend Developer Intern
+
+Rankbook Center for Learning and Software Solutions Pvt. Ltd.
+
+April 2024 – July 2024 | Mysuru
+
+Developed responsive web interfaces using HTML, CSS and JavaScript.
+
+Designed user interface components with a focus on usability.
+
+Collaborated with the development team on testing and debugging.
+
+🚀 Featured Projects
+
+Snap Deals – Android Application
+
+An Android marketplace application designed to connect customers with nearby shops, allowing users to discover products, compare offers and explore customer reviews.
+
+Technologies: Java, XML, Android Studio and Firebase.
+
+Student Career Guidance System
+
+A web-based platform designed to help students explore suitable courses, universities, certifications and career opportunities based on their interests.
+
+Technologies: PHP, Bootstrap and SQL Server.
+
+ESG Reporting Engine
+
+An internship project where I contributed as a Security Reviewer, supporting application testing, troubleshooting, technical documentation and security workflow reviews.
+
+Technologies: Linux, Bash, Git and GitHub.
+
+🎓 Education
+
+Qualification
+
+Institution
+
+Academic Score
+
+Master of Computer Applications (MCA)
+
+Vidya Vikas Institute of Engineering and Technology
+
+80.4%
+
+Bachelor of Computer Applications (BCA)
+
+MIT First Grade College
+
+8.46 CGPA
+
+📜 Certifications
+
+Python Essentials 1 – Cisco Networking Academy
+
+Python Essentials 2 – Cisco Networking Academy
+
+Research Methodology and Intellectual Property Rights – VTU
+
+Cloud Computing – VTU
+
+💻 Portfolio Technologies
+
+This portfolio is designed and developed using:
+
+HTML5
+
+CSS3
+
+JavaScript
+
+Responsive Web Design
+
+UI/UX Design Principles
+
+GitHub Pages
+
+🎯 Career Objectives
+
+I am looking forward to opportunities in software development, application development, frontend development, software testing and cybersecurity, where I can apply my technical knowledge, contribute to meaningful projects and continue growing professionally.
+
+🤝 Connect With Me
+
+LinkedIn: Divyashree N
+
+GitHub: nbhoomi567-hash
+
+Portfolio: Divyashree N – Personal Portfolio
+
+Email: nbhoomi567@gmail.com
+
+Location: Mysuru, Karnataka, India
+
+Every project is an opportunity to learn, improve and create something meaningful.
+
+Designed and maintained by Divyashree N.
+
+© 2026 Divyashree N.
