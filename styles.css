@@ -260,3 +260,25 @@ p,h1,h2,h3{margin:0}
 }
 @media(max-width:330px){.cert-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+/* Resume download button */
+a.resume-download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 24px;
+    min-height: 48px;
+    background-color: #2859ba;
+    color: #ffffff;
+    border: 1px solid #2859ba;
+    border-radius: 12px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+a.resume-download:hover {
+    background-color: #19469d;
+    color: #ffffff;
+    transform: translateY(-2px);
+}
