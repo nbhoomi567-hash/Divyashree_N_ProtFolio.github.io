@@ -6,7 +6,7 @@ Welcome to my personal portfolio! This website represents my academic background
 
 ## 🌐 Portfolio Website
 
-[Explore My Portfolio](https://nbhoomi567-hash.github.io/Divyashree_N_PortFolio.github.io/)
+[Explore My Portfolio](https://nbhoomi567-hash.github.io/Divyashree_N_ProtFolio.github.io/)
 
 ## 👩‍💻 About Me
 
